@@ -8,3 +8,8 @@ logs/*
 .idea/
 .vscode/
 *.suo
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
